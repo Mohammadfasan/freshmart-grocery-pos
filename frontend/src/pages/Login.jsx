@@ -2,6 +2,7 @@ import { useState } from 'react';
 import { Navigate, useNavigate } from 'react-router-dom';
 import { Store, Lock, User, Eye, EyeOff, AlertCircle, Loader2 } from 'lucide-react';
 import { useAuth, getHomeRouteForRole } from '../context/AuthContext';
+import { API_URL } from '../api';
 
 export default function Login() {
   const { isAuthenticated, role, login } = useAuth();
@@ -149,7 +150,7 @@ export default function Login() {
         </div>
 
         <p className="text-center text-xs text-slate-500 mt-4">
-          Backend API: <span className="font-mono text-slate-600">http://localhost:5000/api</span>
+          Backend API: <span className="font-mono text-slate-600">{API_URL}</span>
         </p>
       </div>
     </div>
